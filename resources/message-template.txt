@@ -1,0 +1,5 @@
+# Plantilla simple de mensaje
+
+Hola {{name}},
+
+Tu build {{build}} finalizó con estado {{status}}.
